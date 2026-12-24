@@ -1,10 +1,12 @@
 {
-  "name": "portfolio-projects",
+  "name": "HabiSphereHub",
   "version": "1.0.0",
-  "description": "HabiSphereHub is a full-stack real estate management system using Node.js, Express, MongoDB, EJS, and Bootstrap. It features containerization with Docker, CI/CD pipelines, Kubernetes orchestration, and Terraform-based Azure cloud deployment for scalable and automated infrastructure.",
-  "main": "index.js",
+  "description": "REST API for property listings built with Node.js, Express and MongoDB. Docker, CI/CD, Kubernetes and Terraform being added progressively.",
+  "main": "api/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node api/server.js",
+    "dev": "nodemon api/server.js",
+    "test": "jest"
   },
   "repository": {
     "type": "git",
